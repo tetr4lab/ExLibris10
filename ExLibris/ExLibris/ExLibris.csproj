@@ -18,17 +18,17 @@
 
   <ItemGroup>
     <ProjectReference Include="..\ExLibris.Client\ExLibris.Client.csproj" />
-    <PackageReference Include="Microsoft.AspNetCore.Authentication.Google" Version="10.0.15" />
-    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="10.0.15" />
-    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="10.0.15" />
-    <PackageReference Include="MudBlazor" Version="9.14.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.Google" Version="10.0.16" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="10.0.16" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="10.0.16" />
+    <PackageReference Include="MudBlazor" Version="9.15.0" />
     <PackageReference Include="MySqlConnector" Version="3.0.0" />
     <PackageReference Include="PetaPoco.Compiled" Version="6.0.683" />
     <PackageReference Include="Tetr4lab" Version="10.0.10" />
-    <PackageReference Include="Tetr4labAuth" Version="10.0.12" />
+    <PackageReference Include="Tetr4labAuth" Version="10.0.14" />
     <PackageReference Include="Tetr4labDatabase" Version="10.0.15" />
     <PackageReference Include="Tetr4labMySqlDatabase" Version="10.0.7" />
-    <PackageReference Include="Tetr4labRazor" Version="10.0.18" />
+    <PackageReference Include="Tetr4labRazor" Version="10.0.20" />
     <PackageReference Include="Tetr4labServer" Version="10.0.1" />
   </ItemGroup>
 
